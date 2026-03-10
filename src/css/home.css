@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #003b32;
+  overflow: hidden;
+  height: 100vh;
+}
+
+.home-wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #003b32;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 35px 80px; /* increased top & bottom padding to bring it down */
+  margin-bottom: 50px;
+  height: 100px; /* taller navbar */
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  height: 100%;
+}
+
+.logo {
+  width: 70px; /* larger logo */
+  height: 70px;
+  border-radius: 50%;
+  animation: pulse 2.5s infinite ease-in-out;
+}
+
+.brand-name {
+  font-size: 2.3rem; /* increased brand font size */
+  color: white;
+  font-weight: 700;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 40px; /* more spacing between Home & Login */
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  font-size: 1.5rem; /* bigger navbar links */
+}
+
+.btn-login {
+  background-color: #009d83;
+  color: white;
+  padding: 12px 26px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.5rem; /* bigger Login button text */
+  transition: background 0.3s ease;
+}
+
+.btn-login:hover {
+  background-color: #00bfa6;
+}
+
+/* Hero Section */
+.hero {
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #003b32;
+  padding: 40px 0;
+}
+
+.hero-card {
+  display: flex;
+  align-items: center; /* center vertically */
+  justify-content: space-between;
+  width: 85%;
+  max-width: 1300px;
+  gap: 40px; /* slight increase for balance */
+}
+
+/* Text Section */
+.hero-text {
+  color: white;
+  flex: 1;
+  text-align: left;
+}
+
+.hero-title {
+  font-size: 4rem; /* bigger title */
+  font-weight: 700;
+  color: white;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.hero-title span {
+  color: white;
+}
+
+.recycle-icon {
+  color: white;
+  font-size: 3rem;
+}
+
+.hero-desc {
+  font-size: 1.4rem;
+  color: #d8e8d6;
+  line-height: 1.9;
+  max-width: 800px; /* increased width */
+  text-align: justify;
+  margin-top: 15px;
+}
+
+/* Carousel */
+.hero-carousel {
+  flex: 1;
+  position: relative;
+  height: 320px; /* reduced image height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carousel-img {
+  position: absolute;
+  width: 110%;
+  max-width: 1000px; /* widened the image */
+  height: 300px; /* reduced height */
+  border-radius: 18px;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.carousel-img.active {
+  opacity: 1;
+}
+
+/* Footer */
+.footer {
+  background-color: #006d5b;
+  text-align: center;
+  color: white;
+  padding: 30px 0 20px;
+  font-size: 1.1rem;
+}
+
+.footer p:first-child {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+.footer-icons {
+  margin: 12px 0;
+  font-size: 1.6rem;
+  letter-spacing: 15px;
+}
+
+/* Animation */
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}

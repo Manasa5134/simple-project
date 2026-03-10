@@ -1,0 +1,390 @@
+/* =======================
+   INDEX PAGE STYLES
+======================= */
+
+.index-page {
+  background: linear-gradient(to bottom right, #f0fdfa, #d1fae5);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 30px 0;
+}
+
+/* =======================
+   MAIN CONTAINER
+======================= */
+
+.dashboard {
+  display: flex;
+  width: 94%;
+  max-width: 1400px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+/* =======================
+   LEFT PANEL
+======================= */
+
+.waste-panel {
+  flex: 1;
+  background: linear-gradient(180deg, #00695C, #009688);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 25px 20px;
+}
+
+.panel-title {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.category-card {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 14px;
+  padding: 18px 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.category-card:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-4px) scale(1.05);
+}
+
+.card-icon {
+  font-size: 1.6rem;
+}
+
+.category-card h3 {
+  margin-top: 8px;
+  font-size: 1rem;
+}
+
+.logout-btn-left {
+  background: #f87171;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.logout-btn-left:hover {
+  background: #ef4444;
+}
+
+/* =======================
+   RIGHT PANEL
+======================= */
+
+.right-panel {
+  flex: 2.7;
+  background: #f9fafb;
+  padding: 40px 50px;
+  display: flex;
+  flex-direction: column;
+  height: 85vh;
+  overflow-y: auto;
+}
+
+/* =======================
+   TITLE
+======================= */
+
+.app-title {
+  text-align: center;
+  color: #065f46;
+  font-size: 2rem;
+  margin: 15px 0 30px;
+  font-weight: 700;
+}
+
+/* =======================
+   IDEA FORM
+======================= */
+
+.idea-center {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.idea-form {
+  width: 100%;
+  max-width: 560px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.idea-form input,
+.idea-form textarea {
+  padding: 14px 16px;
+  border: 1px solid #a7f3d0;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.idea-form textarea {
+  min-height: 100px;
+  resize: none;
+}
+
+.idea-form button {
+  margin-top: 10px;
+  align-self: center;
+  padding: 14px 44px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #059669, #047857);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(5, 150, 105, 0.35);
+  transition: all 0.25s ease;
+}
+
+.idea-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(5, 150, 105, 0.45);
+}
+
+.idea-form button:active {
+  transform: scale(0.96);
+}
+
+/* =======================
+   WASTE INFO CARD
+======================= */
+
+.waste-info-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.waste-title {
+  text-align: center;
+  color: #065f46;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.waste-description {
+  text-align: center;
+  font-size: 0.95rem;
+  color: #4b5563;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+/* =======================
+   IMAGE ROW
+======================= */
+
+.image-row {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: stretch;
+  margin-top: 20px;
+}
+
+.image-row img {
+  flex: 1;
+  max-width: 32%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 14px;
+  background: #f1f5f9;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.image-row img:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.22);
+}
+
+/* =======================
+   ✨ CREATIVE IDEAS (FIXED)
+======================= */
+
+.ideas-subheading {
+  text-align: center;
+  color: #065f46;
+  font-size: 1.4rem;
+  margin: 30px 0 18px;
+  font-weight: 700;
+}
+
+.ideas-chip-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* ✅ Equal 2×2 */
+  gap: 16px;
+}
+
+.idea-chip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(to right, #ecfdf5, #f0fdfa);
+  padding: 14px 16px;
+  border-radius: 14px;
+  font-size: 0.95rem;
+  color: #065f46;
+  font-weight: 600;
+  box-shadow: 0 6px 16px rgba(16, 185, 129, 0.18);
+  transition: all 0.25s ease;
+  min-height: 58px; /* equal height */
+}
+
+.idea-chip:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 12px 28px rgba(16, 185, 129, 0.35);
+}
+
+.idea-icon {
+  font-size: 1.2rem;
+}
+
+/* =======================
+   COMMUNITY IDEAS
+======================= */
+
+.ideas-heading {
+  text-align: center;
+  color: #00695C;
+  font-size: 1.6rem;
+  margin: 35px 0 20px;
+}
+
+.ideas-list {
+  display: grid;
+  gap: 16px;
+}
+
+.idea-tile {
+  background: linear-gradient(to right, #ecfdf5, #f0fdfa);
+  border-left: 6px solid #10b981;
+  padding: 18px 22px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.25s ease;
+}
+
+/* =======================
+   ACTION ICONS (EDIT / DELETE)
+======================= */
+
+.tile-actions {
+  display: flex;
+  gap: 12px;
+}
+
+/* Base icon button */
+.icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* ✏️ EDIT ICON */
+.icon.edit {
+  background: linear-gradient(135deg, #34d399, #059669);
+  color: #ffffff;
+}
+
+.icon.edit:hover {
+  transform: translateY(-3px) scale(1.1);
+  box-shadow: 0 10px 22px rgba(16, 185, 129, 0.55);
+}
+
+/* 🗑 DELETE ICON */
+.icon.delete {
+  background: linear-gradient(135deg, #f87171, #dc2626);
+  color: #ffffff;
+}
+
+.icon.delete:hover {
+  transform: translateY(-3px) scale(1.1);
+  box-shadow: 0 10px 22px rgba(239, 68, 68, 0.55);
+}
+
+/* Click feedback */
+.icon:active {
+  transform: scale(0.95);
+}
+
+
+.idea-tile:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(16, 185, 129, 0.25);
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+
+@media (max-width: 900px) {
+  .image-row {
+    flex-direction: column;
+  }
+
+  .image-row img {
+    max-width: 100%;
+    height: 240px;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard {
+    flex-direction: column;
+  }
+
+  .right-panel {
+    padding: 30px;
+    height: auto;
+  }
+
+  .idea-form button {
+    width: 100%;
+  }
+
+  .ideas-chip-grid {
+    grid-template-columns: 1fr; /* mobile */
+  }
+}

@@ -1,0 +1,146 @@
+.registerPage {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(120deg, #00796b, #004d40);
+  font-family: "Poppins", sans-serif;
+}
+
+.registerCard {
+  width: 900px;
+  display: flex;
+  border-radius: 20px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* LEFT PANEL */
+.leftPanel {
+  width: 45%;
+  background: linear-gradient(135deg, #004d40, #009688);
+  color: white;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.leftPanel img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+.leftPanel h2 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+.leftPanel p {
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+/* RIGHT PANEL */
+.rightPanel {
+  width: 55%;
+  background: #ffffff;
+  padding: 35px 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADING */
+.heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.8rem;
+  color: #004d40;
+  margin-bottom: 25px;
+  white-space: nowrap;
+}
+
+.headingSub {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1f1f1f;
+}
+
+/* FORM */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* 🔽 FIXED INPUT SIZE */
+.inputBox {
+  display: flex;
+  align-items: center;
+  border: 2px solid #00796b;
+  border-radius: 8px;
+  height: 44px;              /* MATCH LOGIN */
+  padding: 0 12px;           /* REMOVE EXTRA HEIGHT */
+  background: #fff;
+}
+
+.inputBox svg {
+  color: #027164;
+  font-size: 1rem;
+}
+
+/* INPUT & SELECT */
+.inputBox input,
+.select {
+  border: none;
+  outline: none;
+  margin-left: 10px;
+  width: 100%;
+  height: 100%;
+  font-size: 0.9rem;         /* SMALLER TEXT */
+  background: transparent;
+}
+
+/* SELECT FIX */
+.select {
+  appearance: none;
+  cursor: pointer;
+}
+
+/* BUTTON */
+.registerBtn {
+  margin-top: 15px;
+  height: 45px;
+  background: #00796b;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.registerBtn:hover {
+  background: #004d40;
+  transform: translateY(-2px);
+}
+
+/* LOGIN TEXT */
+.loginText {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.loginText a {
+  color: #00796b;
+  font-weight: 600;
+  text-decoration: none;
+}

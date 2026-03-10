@@ -1,0 +1,78 @@
+.dealer-dashboard {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+
+  /* Background image with transparent green overlay */
+  background:
+    linear-gradient(
+      rgba(2, 44, 34, 0.85),
+      rgba(2, 44, 34, 0.85)
+    ),
+    url("../images/production.png");
+
+  background-size: cover;
+  background-position: center;
+}
+
+/* CARD */
+.dashboard-card {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 40px;
+  width: 380px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(4px);
+}
+
+.dashboard-card h2 {
+  color: #064e3b;
+  margin-bottom: 10px;
+}
+
+.welcome-text {
+  margin-bottom: 30px;
+  color: #555;
+  font-size: 15px;
+}
+
+.dashboard-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.dash-btn {
+  padding: 12px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.dash-btn.primary {
+  background-color: #059669;
+  color: white;
+}
+
+.dash-btn.primary:hover {
+  background-color: #047857;
+}
+
+.dash-btn.secondary {
+  background-color: #e5e7eb;
+  color: #111827;
+}
+
+.dash-btn.secondary:hover {
+  background-color: #d1d5db;
+}
+
+.dash-link {
+  text-decoration: none;
+}

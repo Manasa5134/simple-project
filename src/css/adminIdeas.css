@@ -1,0 +1,142 @@
+/* ROOT */
+.admIdeas-scrollRoot {
+  height: 100vh;
+  overflow-y: auto;
+  background: #064e3b;
+}
+
+.admIdeas-page {
+  padding: 30px;
+}
+
+/* HEADER */
+.admIdeas-header {
+  background: linear-gradient(135deg, #065f46, #064e3b);
+  padding: 30px;
+  border-radius: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.25);
+}
+
+.admIdeas-topRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.admIdeas-backBtn {
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  color: #ecfeff;
+  padding: 6px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.admIdeas-backBtn:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.admIdeas-badge {
+  background: #22c55e;
+  color: white;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.admIdeas-headerLeft h2 {
+  font-size: 34px;
+  color: #ecfeff;
+}
+
+.admIdeas-headerLeft p {
+  color: #d1fae5;
+  font-size: 15px;
+}
+
+.admIdeas-headerRight img {
+  width: 250px;
+  padding: 10px;
+  border-radius: 16px;
+}
+
+/* TABLE CARD */
+.admIdeas-tableCard {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.admIdeas-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admIdeas-table th {
+  background: #f1f5f9;
+  padding: 14px;
+  text-align: left;
+}
+
+.admIdeas-table td {
+  padding: 14px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.bold {
+  font-weight: 600;
+}
+
+/* INPUT */
+.admIdeas-priceInput {
+  width: 100px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #cbd5f5;
+}
+
+/* ACTIONS */
+.admIdeas-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.admIdeas-convertBtn {
+  background: #22c55e;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.admIdeas-deleteBtn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.admIdeas-empty {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .admIdeas-header {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+}

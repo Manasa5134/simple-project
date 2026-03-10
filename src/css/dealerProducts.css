@@ -1,0 +1,138 @@
+.dealer-products-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #064e3b, #022c22);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.products-card {
+  background: #ffffff;
+  width: 90%;
+  max-width: 900px;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+.products-card h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #064e3b;
+}
+
+.products-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.products-table thead {
+  background-color: #059669;
+  color: white;
+}
+
+.products-table th,
+.products-table td {
+  padding: 12px;
+  text-align: center;
+}
+
+.products-table tbody tr {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.products-table tbody tr:hover {
+  background-color: #f0fdf4;
+}
+
+.product-name {
+  font-weight: 600;
+  color: #065f46;
+}
+
+.qty-input {
+  width: 60px;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  text-align: center;
+}
+
+.total-price {
+  font-weight: bold;
+  color: #047857;
+}
+
+.order-btn {
+  background-color: #059669;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.order-btn:hover {
+  background-color: #047857;
+}
+
+.no-data {
+  text-align: center;
+  margin-top: 20px;
+  color: #555;
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+/* 🔙 Back to Dashboard button */
+.back-btn {
+  background: none;
+  border: none;
+  color: #047857;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.back-btn:hover {
+  text-decoration: underline;
+}
+.progress-bar {
+  display: flex;
+  align-items: center;
+  margin: 12px 0 18px;
+}
+
+.step {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  background: #e5e7eb;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.step.active {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.line {
+  flex: 1;
+  height: 3px;
+  background: #e5e7eb;
+}
+
+.line.active {
+  background: #22c55e;
+}

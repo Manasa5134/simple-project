@@ -1,0 +1,216 @@
+/* PAGE */
+.dealer-orders-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #065f46, #022c22);
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* CARD */
+.orders-card {
+  background: #ffffff;
+  width: 95%;
+  max-width: 1000px;
+  padding: 26px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* BACK */
+.back-btn {
+  background: none;
+  border: none;
+  color: #047857;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+/* TITLE */
+.page-title {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #064e3b;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* SCROLL */
+.orders-scroll {
+  max-height: 65vh;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+/* ORDER CARD */
+.order-card {
+  background: #f9fafb;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* HEADER */
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.order-header h4 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #064e3b;
+}
+
+/* STATUS BADGE */
+.badge {
+  font-size: 12px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-top: 6px;
+  display: inline-block;
+  font-weight: 600;
+}
+
+/* Pending – Orange */
+.badge.pending {
+  background: #ffedd5;
+  color: #9a3412;
+  border: 1px solid #fdba74;
+}
+
+/* Confirmed – Blue */
+.badge.confirmed {
+  background: #dbeafe;
+  color: #1e40af;
+  border: 1px solid #93c5fd;
+}
+
+/* Delivered – Green */
+.badge.delivered {
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #86efac;
+}
+
+/* Cancelled – Red */
+.badge.cancelled {
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fca5a5;
+}
+
+/* RIGHT SIDE */
+.order-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.amount {
+  font-size: 18px;
+  font-weight: 700;
+  color: #047857;
+}
+
+/* CANCEL BUTTON */
+.cancel-btn {
+  background: #dc2626;
+  color: #ffffff;
+  border: none;
+  padding: 7px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cancel-btn:hover {
+  background: #b91c1c;
+}
+
+.cancel-btn.disabled {
+  background: #e5e7eb;
+  color: #9ca3af;
+  cursor: not-allowed;
+}
+
+/* PROGRESS */
+.progress {
+  display: flex;
+  justify-content: space-between;
+  margin: 18px 0;
+  padding-bottom: 12px;
+  border-bottom: 1px dashed #e5e7eb;
+}
+
+.progress span {
+  flex: 1;
+  text-align: center;
+  padding: 7px;
+  border-radius: 10px;
+  background: #e5e7eb;
+  margin: 0 4px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.progress span.done {
+  background: #bbf7d0;
+  color: #065f46;
+  font-weight: 700;
+}
+
+/* ITEMS */
+.items {
+  margin-top: 14px;
+}
+
+/* ITEMS HEADER (SMALL & MUTED) */
+.items-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+}
+
+/* ITEM ROW (BIGGER & CLEAR) */
+.item-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  font-size: 15px;
+  color: #111827;
+}
+
+.item-row b {
+  font-size: 16px;
+  color: #047857;
+}
+
+/* EMPTY */
+.no-data {
+  text-align: center;
+  color: #555;
+  margin-top: 20px;
+}
+
+/* SCROLLBAR */
+.orders-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.orders-scroll::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 10px;
+}
+
+
